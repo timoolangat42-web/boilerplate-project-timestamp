@@ -1,4 +1,3 @@
-
 const express = require('express');
 const app = express();
 
@@ -13,8 +12,8 @@ app.get('/', (req, res) => {
 });
 
 // Timestamp API route
-app.get(/^\/api(?:\/([^/]+))?\/?$/, (req, res) => {
-  const dateParam = req.params[0];
+app.get('/api/:date?', (req, res) => {
+  const dateParam = req.params.date;
 
   let date;
 
