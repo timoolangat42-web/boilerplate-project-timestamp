@@ -1,7 +1,7 @@
 {
-  "name": "fcc-api-projects-boilerplate",
-  "version": "0.0.1",
-  "description": "An FCC Backend Challenge",
+  "name": "timestamp-microservice",
+  "version": "1.0.0",
+  "description": "freeCodeCamp Timestamp Microservice Project",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -12,17 +12,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/freeCodeCamp/boilerplate-project-timestamp.git"
+    "url": "https://github.com/timoolangat42-web/boilerplate-project-timestamp.git"
   },
   "bugs": {
-    "url": "https://github.com/freeCodeCamp/freeCodeCamp/issues"
+    "url": "https://github.com/timoolangat42-web/boilerplate-project-timestamp/issues"
   },
-  "homepage": "https://github.com/freeCodeCamp/boilerplate-project-timestamp#readme",
-  "author": "freeCodeCamp <team@freecodecamp.org>",
+  "homepage": "https://github.com/timoolangat42-web/boilerplate-project-timestamp#readme",
+  "author": "timoolangat42-web",
   "keywords": [
     "node",
     "express",
-    "freeCodeCamp"
+    "freeCodeCamp",
+    "timestamp"
   ],
   "license": "MIT"
 }
